@@ -1,0 +1,29 @@
+# React and Node.js
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Spring Boot and Maven
+**/target/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
